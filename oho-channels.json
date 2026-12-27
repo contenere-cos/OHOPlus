@@ -1,0 +1,20 @@
+{
+  "channels": {
+    "game": {
+      "dev": {
+        "apk": "OHOPlus-game.apk",
+        "code": 12,
+        "files": {
+          "OHOPlus-game-8ea43fb8490d8099-e9f21bf72869fe07.ohopatch": "71cbf60052311d164330444a9cb280ad1ecfd52f2dad0be54fe77b94f3fdfc90",
+          "OHOPlus-game.apk": "e9f21bf72869fe070f5e7877c9e255cc2a7b1a73b1e229cdd65cf93a0275001b",
+          "OHOPlus-game.apk.sha256": "903b81af668b3c2ae8fc27f97c135b9aa739e35f5833ed2227365a9615755616"
+        },
+        "product": "game",
+        "sha256": "e9f21bf72869fe070f5e7877c9e255cc2a7b1a73b1e229cdd65cf93a0275001b",
+        "tag": "oho-game-12-e9f21bf72869fe07",
+        "version": "1.1.0-dev.2"
+      }
+    }
+  },
+  "schema": 1
+}
