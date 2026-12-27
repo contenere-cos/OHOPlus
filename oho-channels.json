@@ -2,17 +2,17 @@
   "channels": {
     "core": {
       "dev": {
-        "apk": "OHOPlus-1.1.0-dev.7.apk",
-        "code": 17,
+        "apk": "OHOPlus-1.1.0-dev.11.apk",
+        "code": 21,
         "files": {
-          "OHOPlus-1.1.0-dev.7.apk": "ce02ec287eeed46c395b0c4c3dd0c53983a76e34cf89d76140091b4eecded3cb",
-          "OHOPlus-16-4ba2eb7fd2641c5f-17.ohopatch": "c121bf60adedc665278b3c179500f0b5da468b94890a24de6a8dc5f5207bc208",
-          "update.json": "64cda84f38379264046ed301a88c591c96814c7294246013139843142c919f39"
+          "OHOPlus-1.1.0-dev.11.apk": "f6a47a8990191f7de23bead3106b2b9609a74a4f436a274d03dc7e4355018a5c",
+          "OHOPlus-17-ce02ec287eeed46c-21.ohopatch": "081284893565d232064e5e921f3432c3dad26516468b7a30c33e968329e687ee",
+          "update.json": "ea18f3ec5caf443bec6829ef0b4de23e153755d12123d77edb95c18d3e45d447"
         },
         "product": "core",
-        "sha256": "ce02ec287eeed46c395b0c4c3dd0c53983a76e34cf89d76140091b4eecded3cb",
-        "tag": "oho-core-17-ce02ec287eeed46c",
-        "version": "1.1.0-dev.7"
+        "sha256": "f6a47a8990191f7de23bead3106b2b9609a74a4f436a274d03dc7e4355018a5c",
+        "tag": "oho-core-21-f6a47a8990191f7d",
+        "version": "1.1.0-dev.11"
       }
     },
     "game": {
