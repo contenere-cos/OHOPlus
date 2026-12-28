@@ -3,15 +3,16 @@
     "air": {
       "dev": {
         "apk": "OHOPlus-air.apk",
-        "code": 29,
+        "code": 30,
         "files": {
-          "OHOPlus-air.apk": "872590729b4e3a94f2ae71be055b25cb260ab96273bdbf27ec97d06a1b4303f1",
-          "OHOPlus-air.apk.sha256": "0788fc978058c65fc2e4d6f59b7a261ccb695513413040faf59f18f64f34e9ff"
+          "OHOPlus-air-872590729b4e3a94-f570aff83840d7f8.ohopatch": "54587dee4605cf0aacb1e38bcb1935c695204076ba66ec78ab4ca84473b91cad",
+          "OHOPlus-air.apk": "f570aff83840d7f86cb8aef249741fb95686c31296599b45280f5d4233b01dc0",
+          "OHOPlus-air.apk.sha256": "cad9742c82c38cce498441857ffc8936460ecd8df02be552b298c12c38af4561"
         },
         "product": "air",
-        "sha256": "872590729b4e3a94f2ae71be055b25cb260ab96273bdbf27ec97d06a1b4303f1",
-        "tag": "oho-air-29-872590729b4e3a94",
-        "version": "1.1.0-dev.19"
+        "sha256": "f570aff83840d7f86cb8aef249741fb95686c31296599b45280f5d4233b01dc0",
+        "tag": "oho-air-30-f570aff83840d7f8",
+        "version": "1.1.0-dev.20"
       }
     },
     "core": {
