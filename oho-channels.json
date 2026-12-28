@@ -1,5 +1,19 @@
 {
   "channels": {
+    "air": {
+      "dev": {
+        "apk": "OHOPlus-air.apk",
+        "code": 29,
+        "files": {
+          "OHOPlus-air.apk": "872590729b4e3a94f2ae71be055b25cb260ab96273bdbf27ec97d06a1b4303f1",
+          "OHOPlus-air.apk.sha256": "0788fc978058c65fc2e4d6f59b7a261ccb695513413040faf59f18f64f34e9ff"
+        },
+        "product": "air",
+        "sha256": "872590729b4e3a94f2ae71be055b25cb260ab96273bdbf27ec97d06a1b4303f1",
+        "tag": "oho-air-29-872590729b4e3a94",
+        "version": "1.1.0-dev.19"
+      }
+    },
     "core": {
       "dev": {
         "apk": "OHOPlus-1.1.0-dev.19.apk",
