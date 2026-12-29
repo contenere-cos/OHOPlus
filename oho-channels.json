@@ -33,16 +33,16 @@
     "game": {
       "dev": {
         "apk": "OHOPlus-game.apk",
-        "code": 30,
+        "code": 32,
         "files": {
-          "OHOPlus-game-6609b0d68050aa8e-db25b9515dd77f95.ohopatch": "605eee67233157ae3180e7f3aa052191155b5352be2813de679d24ce4757a0b6",
-          "OHOPlus-game.apk": "db25b9515dd77f952dd37a2b38187fb02593a9f5e935b8350ce44f1b71b85180",
-          "OHOPlus-game.apk.sha256": "fcdb88b2e61e320bcb0bd3972e113715af5418a521fa44c3386642a6c1e0ecf9"
+          "OHOPlus-game-db25b9515dd77f95-e030fb9f887c760f.ohopatch": "6cbe6790fbdb723268c42f08064718aac99b0803bc288ed516875de28a9a534a",
+          "OHOPlus-game.apk": "e030fb9f887c760f58857269b13f8e6b38aa59da80e327cd2dac2631aaa25f71",
+          "OHOPlus-game.apk.sha256": "b7fab2f647ba4c054b5dbc4dd42020f575c39718310073caff99abfed682b71c"
         },
         "product": "game",
-        "sha256": "db25b9515dd77f952dd37a2b38187fb02593a9f5e935b8350ce44f1b71b85180",
-        "tag": "oho-game-30-db25b9515dd77f95",
-        "version": "1.1.0-dev.20"
+        "sha256": "e030fb9f887c760f58857269b13f8e6b38aa59da80e327cd2dac2631aaa25f71",
+        "tag": "oho-game-32-e030fb9f887c760f",
+        "version": "1.1.0-dev.22"
       }
     }
   },
