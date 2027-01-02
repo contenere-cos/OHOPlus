@@ -3,57 +3,55 @@
     "air": {
       "dev": {
         "apk": "OHOPlus-air.apk",
-        "code": 41,
+        "code": 42,
         "files": {
-          "OHOPlus-air-e0f0d3d8cdfa71fc-f5628f5c6117ce8b.ohopatch": "d6f4c036c884194e4cedc073a67ca1161c26bec6488bc74ad44d43b6bb539600",
-          "OHOPlus-air.apk": "6373b5881830f22ee69743513d18114216d1168363fad170eeda6247019fe389",
-          "OHOPlus-air.apk.sha256": "e48c46dd4062b9396c7441cadea452aa137a2ff76b6eb4873745d7a56f4547b3",
-          "OHOPlus-air.ohopack": "f5628f5c6117ce8b515e8c666bf3a92b056efa749caedec7daeb3224476ac7ab",
-          "OHOPlus-air.ohopack.sha256": "27c30a4500f871925929d22c214e560186c5329eab4c88dd9a2b130b9de8cb76"
+          "OHOPlus-air-f5628f5c6117ce8b-3801c60ddd4d96c9.ohopatch": "2b1137c452093edc658c0e581e8c85141e00ae3d8fb690b9efd343eae4fee9c9",
+          "OHOPlus-air.apk": "d2178cd64ae4d9931198114a91e1db5d36bd00ad826dcea7a77459cb4c268aa0",
+          "OHOPlus-air.apk.sha256": "f8d48ab12a06edbc0f3204e5800b91fd9eb5d7f5cdfb085821c623a9e0060266",
+          "OHOPlus-air.ohopack": "3801c60ddd4d96c990d7c35854b2880c23a9f7b64e21695dba9c27180f38528a",
+          "OHOPlus-air.ohopack.sha256": "55e39f1bebf2d59b0e58dcfd51e7bd92e06a7bdb3efc1325730e36755ae7ebf9"
         },
-        "framework": "f660327f399a4823ab890a5c12a1546aa728d71c03ab2e7cb05571d0d4a867f7",
+        "framework": "c7aedbd32ba699ba0a701e14592cfc699702e32015c2395f2dea12d3d689ed16",
         "product": "air",
-        "sha256": "6373b5881830f22ee69743513d18114216d1168363fad170eeda6247019fe389",
-        "tag": "oho-air-41-6373b5881830f22e",
-        "version": "1.1.0-dev.31"
+        "sha256": "d2178cd64ae4d9931198114a91e1db5d36bd00ad826dcea7a77459cb4c268aa0",
+        "tag": "oho-air-42-d2178cd64ae4d993",
+        "version": "1.1.0-dev.32"
       }
     },
     "core": {
       "dev": {
-        "apk": "OHOPlus-1.1.0-dev.31.apk",
-        "code": 41,
+        "apk": "OHOPlus-1.1.0-dev.32.apk",
+        "code": 42,
         "files": {
-          "OHOPlus-1.1.0-dev.31.apk": "0e9a019dfc9e74f6ef0a3d92985f4730874209dca528bfdca3b2ea115887294a",
-          "OHOPlus-37-943059bd1848b189-41.ohopatch": "a3dae8e04c6b3b5505a35d344f9108212bff80596a8eeda57e20810772620e19",
-          "OHOPlus-37-b2d1b4d907b0f666-41.ohopatch": "7fec7b31afc9c6bc3784c48abea7383a4e443f7f584abbf99b0278c5f345ed8a",
-          "OHOPlus-37-c7abb0a0a0447bc0-41.ohopatch": "3f785b95560d12c1b1ec98fbca457ee396c339cbae34773f94bbd0a6b12ddda2",
-          "OHOPlus-37-f5b902d17b56fe99-41.ohopatch": "0965729c36e7333a931b6b2fd1457f315a96a9210eff57ba80f452f5d1808299",
-          "OHOPlus-core.apk": "33b66c27c2b9572aaec941cb44b5feb2d5fca299d873becf09ab7d1070e26068",
-          "update.json": "311a05865c6f7eb9b321f064dc97652ea41f28fd75449b99b48372e0b866224a"
+          "OHOPlus-1.1.0-dev.32.apk": "d46601df6a1105fa5f588ccdd6d0243b4ed6b9abd68affd776f0b8eae5d38b5d",
+          "OHOPlus-41-0e9a019dfc9e74f6-42.ohopatch": "b5c0ef66ef7309e645112771b51aff1716c9d7fc16e4e26c664024d8e431a12d",
+          "OHOPlus-41-805748d75331f531-42.ohopatch": "53d375ef4a94e7bcc24dc1d5f2103ef70a6a191700f0124dafb868764ceab536",
+          "OHOPlus-core.apk": "88d5e842471f072c81b15bec96800dac8e1e64b86fd8c03c1df90c3a7325f5b4",
+          "update.json": "6c922d54434a0a27c73ef6dbb1d849d7e24a0ba86a3fc950f00f1072192cf3f4"
         },
-        "framework": "f660327f399a4823ab890a5c12a1546aa728d71c03ab2e7cb05571d0d4a867f7",
+        "framework": "c7aedbd32ba699ba0a701e14592cfc699702e32015c2395f2dea12d3d689ed16",
         "product": "core",
-        "sha256": "0e9a019dfc9e74f6ef0a3d92985f4730874209dca528bfdca3b2ea115887294a",
-        "tag": "oho-core-41-0e9a019dfc9e74f6",
-        "version": "1.1.0-dev.31"
+        "sha256": "d46601df6a1105fa5f588ccdd6d0243b4ed6b9abd68affd776f0b8eae5d38b5d",
+        "tag": "oho-core-42-d46601df6a1105fa",
+        "version": "1.1.0-dev.32"
       }
     },
     "game": {
       "dev": {
         "apk": "OHOPlus-game.apk",
-        "code": 41,
+        "code": 42,
         "files": {
-          "OHOPlus-game-aa42273df07d9d63-b9506429195ed802.ohopatch": "d49de9daf853fc0bae81d6fba0e61566d3d586779a2929ca9742c24e9d73cfa7",
-          "OHOPlus-game.apk": "805748d75331f531834098e12ced46c0d51a40f256f58e15f4e393c8b1a2656b",
-          "OHOPlus-game.apk.sha256": "72eba9454f9801cd11588368e504597a517927fb7bcc85c28d7942a15ba12a4b",
-          "OHOPlus-game.ohopack": "b9506429195ed802755441235d706b81e7b28cef6821519864bef303452b6a0b",
-          "OHOPlus-game.ohopack.sha256": "a562d8e0364614370fbb70a58a50c00033ce9dc9aa2e51211181cc598ab24bc6"
+          "OHOPlus-game-b9506429195ed802-74f6592866b277dd.ohopatch": "22865e7ba2aa07e066083e4a296272de788dcc850a98a9899dbc62bdd4dc120a",
+          "OHOPlus-game.apk": "d4b036449b9b7ba0a786b433cf4c76aa1faa45b087e9b606d6b251e4a2f8a129",
+          "OHOPlus-game.apk.sha256": "bee91fe6bbbe1511115bec910706ce3c38dd2298420aa6d0bfb26e107918621c",
+          "OHOPlus-game.ohopack": "74f6592866b277dd22259aad8e2b4e9cf546893fc3667988bbdf0b8f8dd6bdc9",
+          "OHOPlus-game.ohopack.sha256": "e70535696103d9f89d13b284a518628ec1e17b4e12d5ea30979ecd33d5d369e6"
         },
-        "framework": "f660327f399a4823ab890a5c12a1546aa728d71c03ab2e7cb05571d0d4a867f7",
+        "framework": "c7aedbd32ba699ba0a701e14592cfc699702e32015c2395f2dea12d3d689ed16",
         "product": "game",
-        "sha256": "805748d75331f531834098e12ced46c0d51a40f256f58e15f4e393c8b1a2656b",
-        "tag": "oho-game-41-805748d75331f531",
-        "version": "1.1.0-dev.31"
+        "sha256": "d4b036449b9b7ba0a786b433cf4c76aa1faa45b087e9b606d6b251e4a2f8a129",
+        "tag": "oho-game-42-d4b036449b9b7ba0",
+        "version": "1.1.0-dev.32"
       }
     }
   },
